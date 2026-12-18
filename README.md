@@ -30,6 +30,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/chirukori/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/chirukori/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chirukori/LEET-CODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0119-pascals-triangle-ii](https://github.com/chirukori/LEET-CODE/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/chirukori/LEET-CODE/tree/master/0139-word-break) |
 | [0228-summary-ranges](https://github.com/chirukori/LEET-CODE/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/chirukori/LEET-CODE/tree/master/0239-sliding-window-maximum) |
@@ -157,6 +158,7 @@
 | [0042-trapping-rain-water](https://github.com/chirukori/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/chirukori/LEET-CODE/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/chirukori/LEET-CODE/tree/master/0085-maximal-rectangle) |
+| [0119-pascals-triangle-ii](https://github.com/chirukori/LEET-CODE/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/chirukori/LEET-CODE/tree/master/0139-word-break) |
 | [0435-non-overlapping-intervals](https://github.com/chirukori/LEET-CODE/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/chirukori/LEET-CODE/tree/master/0678-valid-parenthesis-string) |
